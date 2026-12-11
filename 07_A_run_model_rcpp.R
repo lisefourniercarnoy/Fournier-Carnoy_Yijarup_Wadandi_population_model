@@ -27,7 +27,7 @@ sourceCpp("functions/age-length_functions/run_full_model_function.cpp", verbose 
 
 ## Get model parameters -------------------------------------------------------
 
-water <- readRDS("data/output_data/02_watergrid.rds"); plot(water$geometry)
+water <- readRDS("data/output_data/02_watergrid.rds")
 
 n_yrs_modelled <- 2024-1900 # number of years to simulate
 
